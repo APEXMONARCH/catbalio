@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catbalio Translator 😺</title>
+  <link rel="stylesheet" href="catbalio.css" />
+</head>
+<body>
+  <div class="container">
+    <h1> Catbalio Translator</h1>
+
+    <textarea id="inputText" placeholder="Type or paste text here..."></textarea>
+
+    <div class="btn-group">
+      <button class="encode" onclick="encodeText()">English ➜ Catbalio</button>
+      <button class="decode" onclick="decodeText()">Catbalio ➜ English</button>
+      <button class="delete" onclick="deleteAll()">🗑️ Delete All</button>
+    </div>
+
+    <div class="output" id="outputText" onclick="copyOnClick()">
+      🔽 Translation will appear here. Click to copy.
+    </div>
+
+    <button class="copy" onclick="copyTranslation()">📋 Copy Translation</button>
+  </div>
+
+  <script src="catbalio.js"></script>
+</body>
+</html>
